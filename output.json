@@ -1,0 +1,47 @@
+{
+  "status": "success",
+  "query": "How do I fetch tweets with expansions?",
+  "results_count": 5,
+  "results": [
+    {
+      "rank": 1,
+      "source": "Tweet Lookup",
+      "chunk_id": "2",
+      "similarity_score": 0.7982940673828125,
+      "char_count": 328,
+      "text": "Name: Multiple Tweets\nMethod: GET\nPath: https://api.twitter.com/2/tweets?ids=\nDescription: This endpoint returns details about up to 100 Tweets specified by the requested IDs. \n\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/lookup/api-reference/get-tweets) for this endpoint."
+    },
+    {
+      "rank": 2,
+      "source": "Search Tweets",
+      "chunk_id": "40",
+      "similarity_score": 0.8632142543792725,
+      "char_count": 477,
+      "text": "Name: Full-archive search\nMethod: GET\nPath: https://api.twitter.com/2/tweets/search/all?query=\nDescription: Search across the complete history of public Tweets matching a search query; since the first Tweet was created in March 2006.\n\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/search/api-reference/get-tweets-search-all) for this endpoint.\n\n\n**NOTE** this endpoint requires access via the Academic Research product track"
+    },
+    {
+      "rank": 3,
+      "source": "Tweet Counts",
+      "chunk_id": "42",
+      "similarity_score": 0.887996256351471,
+      "char_count": 483,
+      "text": "Name: Full-archive Tweet counts\nMethod: GET\nPath: https://api.twitter.com/2/tweets/counts/all?query=\nDescription: Search across the complete history of public Tweets matching a search query; since the first Tweet was created in March 2006.\n\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/search/api-reference/get-tweets-search-all) for this endpoint.\n\n\n**NOTE** this endpoint requires access via the Academic Research product track"
+    },
+    {
+      "rank": 4,
+      "source": "Tweet Lookup",
+      "chunk_id": "0",
+      "similarity_score": 0.9411700963973999,
+      "char_count": 318,
+      "text": "Name: Single Tweet\nMethod: GET\nPath: https://api.twitter.com/2/tweets/:id\nDescription: This endpoint returns details about the Tweet specified by the requested ID.\n\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/lookup/api-reference/get-tweets-id) for this endpoint."
+    },
+    {
+      "rank": 5,
+      "source": "Tweet Counts",
+      "chunk_id": "41",
+      "similarity_score": 0.9530233144760132,
+      "char_count": 329,
+      "text": "Name: Recent Tweet counts\nMethod: GET\nPath: https://api.twitter.com/2/tweets/counts/recent?query=\nDescription: Search for public Tweets created in the last 7 days.\n\nFor full details, see the [API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/search/api-reference/get-tweets-search-recent) for this endpoint."
+    }
+  ]
+}
